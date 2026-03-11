@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.nupkg
+packages/
+__pycache__/
+*.pyc
+.claude/
